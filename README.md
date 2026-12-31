@@ -1,4 +1,22 @@
+<div align="center">
+
 # Optimization Engine
+
+**Multi-asset portfolio optimization that returns the evidence, not just the weights.**
+
+[![PyPI](https://img.shields.io/pypi/v/finport-optengine?color=1f6feb&label=PyPI)](https://pypi.org/project/finport-optengine/)
+[![Python](https://img.shields.io/badge/python-3.9%2B-3776ab?logo=python&logoColor=white)](https://pypi.org/project/finport-optengine/)
+[![CI](https://github.com/alanvaa06/finport-optengine/actions/workflows/ci.yml/badge.svg)](https://github.com/alanvaa06/finport-optengine/actions/workflows/ci.yml)
+[![Docs](https://github.com/alanvaa06/finport-optengine/actions/workflows/docs.yml/badge.svg)](https://alanvaa06.github.io/finport-optengine/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/alanvaa06/finport-optengine/blob/main/LICENSE)
+
+[Install](#install) · [The five questions](#the-five-questions-it-answers) · [What's inside](#whats-inside) · [Use it](#use-it) · [API reference](https://alanvaa06.github.io/finport-optengine/) · [Changelog](https://github.com/alanvaa06/finport-optengine/blob/main/CHANGELOG.md)
+
+</div>
+
+| 14 optimization methods | 6 covariance estimators | 7 data providers | 4 interfaces |
+| :---: | :---: | :---: | :---: |
+| Markowitz to NCO, CVaR and CDaR | Ledoit-Wolf, OAS, EWMA, denoised… | Yahoo, Stooq, FRED, FMP, Tiingo, files, sample | Python API · `optengine` CLI · Streamlit · MCP server |
 
 A multi-asset portfolio optimization engine with a clean API, a Streamlit
 UI, a CLI, and an MCP server. Built on top of `cvxpy`, `scipy`, `pandas`
@@ -1301,7 +1319,7 @@ The narrative above says what the engine is for. Three documents say what it
 
 | | |
 | --- | --- |
-| **API reference** | Every one of the 168 exported names with its signature, parameters, units and errors — generated from the docstrings by `scripts/build_api_docs.py`, so it cannot drift from the code. Build it locally with `pip install "finport-optengine[docs]"` then `python scripts/build_api_docs.py`; CI publishes it to GitHub Pages on every push to `main`. |
+| **API reference** | Every one of the 168 exported names with its signature, parameters, units and errors — generated from the docstrings by `scripts/build_api_docs.py`, so it cannot drift from the code. Build it locally with `pip install "finport-optengine[docs]"` then `python scripts/build_api_docs.py`; CI publishes it to [GitHub Pages](https://alanvaa06.github.io/finport-optengine/) on every push to `main`. |
 | [`docs/ERRORS.md`](https://github.com/alanvaa06/finport-optengine/blob/main/docs/ERRORS.md) | The refusal contract: all twenty-seven exception types, which to catch, which are recoverable, the CLI's exit codes, and the failures that are *reported* rather than raised — degraded cost models, skipped identifiers, post-solve constraint breaches. |
 | [`AGENTS.md`](https://github.com/alanvaa06/finport-optengine/blob/main/AGENTS.md) | The API map and the `--json` CLI contract, written for a caller who wants the shortest correct program. |
 
